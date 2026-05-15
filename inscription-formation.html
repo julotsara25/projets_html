@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Formation</title>
+    <!--Titre de la page affiché dans l'onglet du navigateur-->
+</head>
+<body>
+     <h1>Formulaire d'inscription</h1>
+     <!--Titre principal de la page-->
+     <form action="#" method="post">
+        <!-- Debut du formulaire avec methode d'envoi -->
+         <fieldset>
+            <!-- Regroupe les elements du formulaire -->
+             <legend>Informations personnelles</legend>
+             <!-- Titre le groupe de champ -->
+             <p>
+                 <label for="civilite">*Civilité</label>
+                 <select name="civilite" id="civilite" required>
+                    <!--select= creation de la liste deroulante pour choix de la civilite -->
+                     <option value="">--Séléctionner--</option>
+                     <!-- definit chaque element individuellement de la liste deroulante -->
+                     <option value="monsieur">M.</option>
+                     <option value="madame">Mme</option>
+                     <option value="autre">Autre</option>
+                 </select>
+             </p>
+             <p>
+                 <label for="nom">*Nom</label>
+                 <input type="text" id="nom" name="nom" minlength="2" placeholder="Votre nom" required>
+                 <!-- champ de saisie de textes simples/ minlength="impose un minimum de 2 caracteres pour valider le champ" -->
+                  <!-- placeholder="affichage d'un texte d'aide temporaire dans le champ" -->
+                   <!-- required="rends la saisie du champ obligatoire" -->
+             </p>
+             <p>
+                 <label for="Prénom">*Prénom</label>
+                 <input type="text" id="Prénom" name="Prénom" minlength="2" placeholder="Votre prénom" required>
+             </p>
+             <p>
+                 <label for="ddn">*Date de naissance</label>
+                 <input type="date" id="ddn" name="date_de_naissance" max="2008-01-01" required>
+                 <!--  <input type="date"> : Affiche un sélecteur de calendrier. 
+                       max="2008-01-01" : Limite la sélection à une date maximale (ici pour vérifier l'âge). -->
+             </p>
+         </fieldset>
+         <fieldset>
+             <legend>Coordonnées</legend>
+             <p>
+                 <label for="email">*Email</label>
+                 <!-- <label for="..."> : Lie un texte explicatif à un champ de saisie précis.  -->
+                 <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+                 <!-- <input type="email"> : Champ qui vérifie automatiquement le format d'une adresse mail. -->
+             </p>
+             <p>
+                 <label for="tel">*Téléphone</label>
+                 <input type="text" id="tel" name="téléphone" pattern="\+509" placeholder="+509xxxxxxxx" required>
+                 <!-- <input type="text"> : Champ de saisie de texte simple.  -->
+                  <!--  pattern="+509" : Utilise une expression régulière pour valider le format du numéro. -->
+             </p>
+             <p>
+                 <label for="ville">*Ville</label>
+                 <input type="text" id="ville" name="ville" placeholder="Votre ville" required>
+             </p>
+             <p>
+                 <label for="pays">*Pays</label>
+                 <select name="pays" id="pays">
+                     <option value="ht" selected>Haiti</option>
+                     <!--  selected : Définit l'option par défaut lors du chargement de la page. -->
+                     <option value="us">Etats-Unis</option>
+                     <option value="fr">France</option>
+                     <option value="rd">Republique Dominicaine</option>
+                     <option value="es">Espagne</option>
+                 </select>
+             </p>
+         </fieldset>
+         <fieldset>
+             <legend>Formation</legend>
+             <p>
+                 <label for="for_choisi">*Formation choisie</label>
+                 <select name="formation_choisie" id="for_choisi" required>
+                     <option value="">--Séléctionner--</option>
+                     <option value="html/css">HTML/CSS</option>
+                     <option value="js">Javascript</option>
+                     <option value="react">React</option>
+                     <option value="pack_complet">Pack complet</option>
+                </select>
+             </p>
+             <p>
+                 <label for="">Niveau actuel</label>
+             </p>
+             <p>
+                 <input type="radio" id="niveau" name="niveau_actuel" required>
+                 <!-- <input type="radio"> : Bouton d'option permettant un seul choix parmi plusieurs.  -->
+                 <label for="niveau">Débutant</label>
+                 <input type="radio" id="niveau" name="niveau_actuel" required>
+                 <label for="niveau">Intermédiaire</label>
+                 <input type="radio" id="niveau" name="niveau_actuel" required>
+                 <label for="niveau">Avancé</label>
+             </p>
+             <p>
+                 <label for="date_debut">Date de début souhaitée</label>
+                 <input type="date" id="date_debut" name="date_debut_souhaite" min="2026-05-13">
+                 <!-- min="2026-05-13" : Empêche la sélection d'une date passée.  -->
+             </p>
+             <p>
+                 <label for="motiv">Motivation : </label>
+             </p>
+             <p>
+                 <textarea name="motivation" id="motiv" rows="10" maxlength="500" placeholder="Pourquoi voulez-vous suivre cette formation ?"></textarea>
+                 <!-- <textarea> : Zone de texte multi-lignes pour les longs messages. 
+                     rows="10" : Définit la hauteur visuelle initiale de la zone de texte. 
+                     maxlength="500" : Limite le nombre total de caractères autorisés. -->
+             </p>
+         </fieldset>
+         <fieldset>
+             <legend>Options</legend>
+             <p>
+                 <label for="modalite">*Modalité</label>
+             </p>
+             <p>
+                 <input type="radio" id="presentiel" name="modalite" required>
+                 <label for="presentiel">Présentiel</label>
+                 <input type="radio" id="en_ligne" name="modalite" required>
+                 <label for="en_ligne">En ligne</label>
+                 <input type="radio" id="hybride" name="modalite" required>
+                 <label for="hybride">Hybride</label>
+             </p>
+             <p>
+                 <label for="horaire_prefere">Horaires Préférées</label>
+             </p>
+             <p>
+                 <input type="checkbox" id="matin" name="horaire_prefere">
+                 <!-- <input type="checkbox"> : Case à cocher permettant plusieurs choix ou une validation. -->
+                 <label for="matin">Matin</label>
+                 <input type="checkbox" id="apres_midi" name="horaire_prefere">
+                 <label for="apres_midi">Après-midi</label>
+                 <input type="checkbox" id="soir" name="horaire_prefere">
+                 <label for="soir">Soir</label>
+             </p>
+             <p>
+                 <input type="checkbox" id="newsletter" name="newsletter">
+                 <label for="newsletter">Recevoir la newsletter</label>
+             </p>
+         </fieldset>
+         <fieldset>
+             <legend>Validation</legend>
+             <p>
+                 <input type="checkbox" id="conditions" name="conditions_generales" required>
+                 <label for="conditions">*J'accepte les conditions générales</label>
+             </p>
+             <p>
+                 <button type="submit">Valider mon inscription</button>
+                 <button type="reset">Effacer</button>
+                     <!-- <button type="submit"> : Bouton qui envoie les données du formulaire. 
+                      <button type="reset"> : Bouton qui efface tous les champs du formulaire. -->
+             </p>
+         </fieldset>
+     </form>
+</body>
+</html>
