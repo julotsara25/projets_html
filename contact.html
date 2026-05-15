@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-moi</title>
+</head>
+<body>
+     <ul> 
+         <li><a href="index.html">Accueil</a></li> 
+         <li><a href="about.html">À propos</a></li> 
+         <li><a href="projets.html">Projets</a></li> 
+         <li><a href="contact.html">Contact</a></li> 
+     </ul> 
+     <h2>Me Contacter</h2> 
+         <fieldset>
+         <form action="#" method="post"> 
+            <!-- <form action="#" method="post"> : Structure le formulaire de contact pour l'envoi de messages -->
+            <!-- Formulaire complet : nom, email, sujet, message --> 
+         <p>
+             <label for="nom">*Nom :</label> 
+                 <!--  <label for="..."> : Associe une étiquette textuelle à un champ de saisie spécifique pour 
+                 l'ergonomie.  -->
+             <input type="text" id="nom" name="nom" required> 
+         </p>
+         <p>
+             <label for="email">*Email :</label> 
+             <input type="email" id="email" name="email" required> 
+         </p>
+         <p>
+             <label for="sujet">Sujet :</label> 
+             <input type="text" id="sujet" name="sujet"> 
+         </p>
+         <p>
+             <label for="message">Message :</label> 
+         </p>
+         <p>
+             <textarea id="message" name="message" rows="5"></textarea> 
+                 <!-- <textarea> : Champ de saisie multi-lignes pour permettre à l'utilisateur d'écrire son 
+                 message. 
+                 rows="5" : Définit la hauteur initiale de la zone de texte à 5 lignes. -->
+         </p>
+         <p>
+             <p>Options de contact :</p> 
+                 <input type="checkbox" id="urgent" name="options" value="Urgent"> 
+                     <!-- <input type="checkbox"> : Case à cocher pour sélectionner des options de contact 
+                     additionnelles.  -->
+                 <label for="urgent">Demande urgente</label> 
+                 <input type="checkbox" id="rappel" name="options" value="Rappel"> 
+                 <label for="rappel">Souhaite être rappelé</label> 
+         </p>
+             <button type="submit">Envoyer</button> 
+         </form>
+         </fieldset>
+        <!-- Coordonnées avec liens fonctionnels --> 
+         <p>Email : <a href="mailto:julotsara25@gmail.com">julotsara25@gmail.com</a></p> 
+         <p>Téléphone : <a href="tel:+50912345678">+509 1234-5678</a></p> 
+         <!-- <a href="mailto:..."> : Lien spécial qui ouvre automatiquement le logiciel de messagerie de 
+             l'utilisateur. 
+             <a href="tel:..."> : Lien cliquable (notamment sur mobile) pour déclencher un appel 
+             téléphonique. -->
+</body>
+</html>
